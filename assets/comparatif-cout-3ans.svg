@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440">
+  <rect width="1200" height="440" rx="20" fill="#062E24" />
+
+  <!-- En-tête -->
+  <text x="600" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF" text-anchor="middle">
+    Comparatif Coût Total sur 3 Ans (Cabinet Duo 2 Postes) &amp; Équipements Inclus
+  </text>
+  <text x="600" y="70" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#A7F3D0" text-anchor="middle">
+    Comparaison transparente face aux solutions médicales en Tunisie — zéro module payant caché
+  </text>
+
+  <!-- Panneau Gauche : Coût Total 3 Ans (en DT) -->
+  <rect x="34" y="94" width="600" height="314" rx="16" fill="#022C22" stroke="#059669" stroke-width="1.5" />
+  <text x="58" y="126" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">
+    Budget estimé sur 36 mois (Cabinet 2 postes — DT)
+  </text>
+
+  <!-- Barre 1 : MedNova Pro À vie -->
+  <text x="58" y="160" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#6EE7B7">
+    MedNova Pro v2.0 — Licence À Vie (Duo)
+  </text>
+  <rect x="362" y="145" width="186" height="20" rx="10" fill="#FBBF24" />
+  <text x="455" y="159" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#064E3B" text-anchor="middle">
+    MEILLEURE RENTABILITÉ
+  </text>
+  <rect x="58" y="170" width="160" height="24" rx="7" fill="#059669" />
+  <text x="230" y="187" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">
+    1 450 DT (paiement unique)
+  </text>
+
+  <!-- Barre 2 : MedNova Pro Annuel x3 -->
+  <text x="58" y="218" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#A7F3D0">
+    MedNova Pro v2.0 — Annuel (490 DT × 3 ans)
+  </text>
+  <rect x="58" y="226" width="165" height="24" rx="7" fill="#10B981" />
+  <text x="235" y="243" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">
+    1 470 DT (tout inclus)
+  </text>
+
+  <!-- Barre 3 : Olycab SaaS (50 DT/m HT + 20 DT/poste) -->
+  <text x="58" y="274" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#CBD5E1">
+    Olycab SaaS (50 DT/m HT + poste suppl. × 36 mois)
+  </text>
+  <rect x="58" y="282" width="290" height="24" rx="7" fill="#64748B" />
+  <text x="360" y="299" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#E2E8F0">
+    ~2 520 DT HT (bloqué hors-ligne)
+  </text>
+
+  <!-- Barre 4 : MedOryx SaaS (1 090 - 1 590 DT/an) -->
+  <text x="58" y="330" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#FCA5A5">
+    MedOryx SaaS Pro / Premium (36 mois Cloud captif)
+  </text>
+  <rect x="58" y="338" width="380" height="24" rx="7" fill="#DC2626" />
+  <text x="450" y="355" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FECACA">
+    3 270 – 4 770 DT
+  </text>
+
+  <text x="58" y="390" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FBBF24">
+    ✓ Jusqu’à 70 % d’économie sur 3 ans — sans jamais bloquer vos dossiers (Lecture Seule à vie)
+  </text>
+
+  <!-- Panneau Droite : Inclus d'office à 0 DT -->
+  <rect x="654" y="94" width="512" height="314" rx="16" fill="#022C22" stroke="#059669" stroke-width="1.5" />
+  <text x="678" y="126" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">
+    Inclus d’office à 0 DT (souvent en option ailleurs)
+  </text>
+
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">
+    <rect x="678" y="144" width="464" height="36" rx="9" fill="#064E3B" fill-opacity="0.72" stroke="#10B981" stroke-opacity="0.4" />
+    <text x="694" y="167" fill="#ECFDF5">✓ 8 Packs Spécialités + Courbes OMS + Vaccins TN + Bilans Bio</text>
+
+    <rect x="678" y="188" width="464" height="36" rx="9" fill="#064E3B" fill-opacity="0.72" stroke="#10B981" stroke-opacity="0.4" />
+    <text x="694" y="211" fill="#ECFDF5">✓ Chambre Noire DICOM (.dcm) + Écho/ECG + Watch Folder</text>
+
+    <rect x="678" y="232" width="464" height="36" rx="9" fill="#064E3B" fill-opacity="0.72" stroke="#10B981" stroke-opacity="0.4" />
+    <text x="694" y="255" fill="#ECFDF5">✓ Écran TV Salle d’Attente (HDMI/Wi-Fi) + Appel Vocal FR/AR</text>
+
+    <rect x="678" y="276" width="464" height="36" rx="9" fill="#064E3B" fill-opacity="0.72" stroke="#10B981" stroke-opacity="0.4" />
+    <text x="694" y="299" fill="#ECFDF5">✓ Tablette PWA sur LAN (PIN + JWT + Constantes + Photos)</text>
+
+    <rect x="678" y="320" width="464" height="36" rx="9" fill="#064E3B" fill-opacity="0.72" stroke="#10B981" stroke-opacity="0.4" />
+    <text x="694" y="343" fill="#ECFDF5">✓ CNAM 3 Filières / 24 APCI (60j + medecins.txt) &amp; TEIF 1.8.8</text>
+
+    <rect x="678" y="364" width="464" height="36" rx="9" fill="#064E3B" fill-opacity="0.72" stroke="#10B981" stroke-opacity="0.4" />
+    <text x="694" y="387" fill="#ECFDF5">✓ Papier Vierge A5/A4 + Ordonnances FR/AR + Cloud AES-256</text>
+  </g>
+</svg>

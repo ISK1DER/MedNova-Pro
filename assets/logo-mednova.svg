@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="mednovaBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#064E3B" />
+      <stop offset="52%" stop-color="#047857" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <linearGradient id="mednovaCross" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#ECFDF5" />
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="54" fill="url(#mednovaBg)" stroke="#6EE7B7" stroke-opacity="0.48" stroke-width="6" />
+  <rect x="106" y="56" width="44" height="144" rx="14" fill="url(#mednovaCross)" />
+  <rect x="56" y="106" width="144" height="44" rx="14" fill="url(#mednovaCross)" />
+  <path d="M188 46 C188 60 194 66 208 66 C194 66 188 72 188 86 C188 72 182 66 168 66 C182 66 188 60 188 46 Z" fill="#FBBF24" />
+</svg>

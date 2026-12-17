@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+  <defs>
+    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#022C22" />
+      <stop offset="50%" stop-color="#064E3B" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <linearGradient id="logoBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#064E3B" />
+      <stop offset="55%" stop-color="#047857" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <radialGradient id="glowTopRight" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowBottomLeft" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#FBBF24" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Fond -->
+  <rect width="1200" height="400" rx="24" fill="url(#heroBg)" />
+  <circle cx="1050" cy="65" r="220" fill="url(#glowTopRight)" />
+  <circle cx="150" cy="340" r="180" fill="url(#glowBottomLeft)" />
+
+  <!-- Motif géométrique discret -->
+  <g stroke="#6EE7B7" stroke-opacity="0.10" fill="none" stroke-width="1.5">
+    <circle cx="1060" cy="140" r="95" />
+    <circle cx="1060" cy="140" r="145" />
+    <circle cx="1060" cy="140" r="195" />
+    <line x1="64" y1="242" x2="1136" y2="242" stroke-opacity="0.18" />
+  </g>
+
+  <!-- Badge haut -->
+  <rect x="64" y="34" width="706" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.12" stroke="#6EE7B7" stroke-opacity="0.40" />
+  <text x="84" y="55" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#D1FAE5" letter-spacing="0.8">
+    SUITE MÉDICALE WINDOWS • 100 % TUNISIE (DT) • HORS-LIGNE &amp; MULTI-POSTES LAN
+  </text>
+
+  <!-- Logo Officiel MedNova Pro (124x124 à x=64, y=88) -->
+  <rect x="61" y="85" width="130" height="130" rx="28" fill="#A7F3D0" fill-opacity="0.16" stroke="#6EE7B7" stroke-opacity="0.55" stroke-width="2" />
+  <g transform="translate(64, 88) scale(0.484375)">
+    <rect width="256" height="256" rx="52" fill="url(#logoBg)" />
+    <rect x="106" y="56" width="44" height="144" rx="14" fill="#FFFFFF" />
+    <rect x="56" y="106" width="144" height="44" rx="14" fill="#FFFFFF" />
+    <path d="M188 46 C188 60 194 66 208 66 C194 66 188 72 188 86 C188 72 182 66 168 66 C182 66 188 60 188 46 Z" fill="#FBBF24" />
+  </g>
+
+  <!-- Titre + Badge v2.0.0 + Accroche -->
+  <text x="216" y="138" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="800" fill="#FFFFFF">
+    MedNova Pro
+  </text>
+  <rect x="598" y="102" width="96" height="34" rx="17" fill="#FBBF24" stroke="#FDE68A" stroke-opacity="0.8" stroke-width="1.5" />
+  <text x="646" y="125" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#064E3B" text-anchor="middle">
+    v2.0.0
+  </text>
+
+  <text x="218" y="176" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" fill="#ECFDF5">
+    La suite médicale multi-spécialités qui libère votre cabinet
+  </text>
+  <text x="218" y="207" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="500" fill="#A7F3D0">
+    DME 360° &amp; 8 Packs Spécialités • Chambre Noire DICOM • Ordonnances FR/AR &amp; Papier Vierge • 24 APCI CNAM &amp; TEIF • TV &amp; PWA
+  </text>
+
+  <!-- 4 Cartes KPI en bas (x=64..1136) -->
+  <g transform="translate(64, 268)">
+    <!-- Carte 1 -->
+    <rect x="0" y="0" width="256" height="88" rx="14" fill="#022C22" fill-opacity="0.65" stroke="#6EE7B7" stroke-opacity="0.35" />
+    <text x="18" y="34" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">
+      100 % Hors-Ligne &amp; LAN
+    </text>
+    <text x="18" y="60" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#A7F3D0">
+      Zéro panne Internet • &lt; 30 ms
+    </text>
+
+    <!-- Carte 2 -->
+    <rect x="272" y="0" width="256" height="88" rx="14" fill="#022C22" fill-opacity="0.65" stroke="#6EE7B7" stroke-opacity="0.35" />
+    <text x="290" y="34" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">
+      8 Packs Spécialités
+    </text>
+    <text x="290" y="60" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#A7F3D0">
+      OMS • DDR/DPA • ECG • ORL • Opht.
+    </text>
+
+    <!-- Carte 3 -->
+    <rect x="544" y="0" width="256" height="88" rx="14" fill="#022C22" fill-opacity="0.65" stroke="#6EE7B7" stroke-opacity="0.35" />
+    <text x="562" y="34" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">
+      Natif Tunisie (DT)
+    </text>
+    <text x="562" y="60" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#A7F3D0">
+      24 APCI • medecins.txt • TEIF 1.8.8
+    </text>
+
+    <!-- Carte 4 (CTA blanche contrastée) -->
+    <rect x="816" y="0" width="256" height="88" rx="14" fill="#FFFFFF" fill-opacity="0.97" />
+    <text x="834" y="34" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#064E3B">
+      Essai Gratuit 30 Jours
+    </text>
+    <text x="834" y="60" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#334155">
+      0 DT • Mode Démo 1-clic • Sans carte
+    </text>
+  </g>
+</svg>

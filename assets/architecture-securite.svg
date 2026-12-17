@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440">
+  <rect width="1200" height="440" rx="18" fill="#0F172A" />
+
+  <text x="600" y="46" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF" text-anchor="middle">
+    Architecture Souveraine v2.0.0 : LAN + TV/PWA, Cloud Anti-Crash &amp; Sécurité Ed25519
+  </text>
+  <text x="600" y="74" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#94A3B8" text-anchor="middle">
+    Zéro dépendance Cloud externe • Vos dossiers restent chiffrés chez vous et récupérables à 100 % en cas de crash PC
+  </text>
+
+  <!-- Carte 1 : RÉSEAU CABINET LAN + TV & PWA -->
+  <rect x="44" y="104" width="346" height="298" rx="16" fill="#1E293B" stroke="#059669" stroke-width="2" />
+  <rect x="66" y="124" width="274" height="26" rx="13" fill="#059669" />
+  <text x="203" y="141" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#FFFFFF" text-anchor="middle">
+    1. RÉSEAU CABINET LAN + TV &amp; PWA
+  </text>
+  <text x="66" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="17.5" font-weight="800" fill="#FFFFFF">
+    Postes, TV &amp; Tablette Soins
+  </text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">
+    <text x="66" y="212">• Base SQLite WAL ultra-rapide (&lt; 30 ms)</text>
+    <text x="66" y="240">• Poste Principal ↔ Secondaires en LAN</text>
+    <text x="66" y="268">• Écran TV Salle d’Attente (HDMI &amp; /tv Wi-Fi)</text>
+    <text x="66" y="296">• Tablette Companion PWA (PIN + JWT)</text>
+    <text x="66" y="324">• Aide intégrée (i) au clic sur chaque module</text>
+    <text x="66" y="368" font-weight="700" fill="#6EE7B7">✓ Logo, cachet &amp; signature sur vos PDF</text>
+  </g>
+
+  <!-- Carte 2 : CLOUD ANTI-CRASH & MIGRATION -->
+  <rect x="427" y="104" width="346" height="298" rx="16" fill="#1E293B" stroke="#2563EB" stroke-width="2" />
+  <rect x="449" y="124" width="274" height="26" rx="13" fill="#2563EB" />
+  <text x="586" y="141" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#FFFFFF" text-anchor="middle">
+    2. CLOUD ANTI-CRASH &amp; MIGRATION
+  </text>
+  <text x="449" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="17.5" font-weight="800" fill="#FFFFFF">
+    Reprise &amp; Sauvegarde AES-256
+  </text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">
+    <text x="449" y="212">• Archives .medbackup chiffrées par mot</text>
+    <text x="449" y="232">  de passe maître (PBKDF2 + AES-256-GCM)</text>
+    <text x="449" y="264">• Synchro auto Google Drive / OneDrive</text>
+    <text x="449" y="292">• Scan archives papier (WIA/TWAIN dossier)</text>
+    <text x="449" y="320">• Import CSV/Excel &amp; partage .medpack</text>
+    <text x="449" y="368" font-weight="700" fill="#93C5FD">✓ Restauration 1-clic dès le 1ᵉʳ écran</text>
+  </g>
+
+  <!-- Carte 3 : SÉCURITÉ Ed25519 & SOUVERAINETÉ -->
+  <rect x="810" y="104" width="346" height="298" rx="16" fill="#1E293B" stroke="#FBBF24" stroke-width="2" />
+  <rect x="832" y="124" width="274" height="26" rx="13" fill="#D97706" />
+  <text x="969" y="141" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#FFFFFF" text-anchor="middle">
+    3. SÉCURITÉ Ed25519 &amp; SOUVERAINETÉ
+  </text>
+  <text x="832" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="17.5" font-weight="800" fill="#FFFFFF">
+    Mises à Jour &amp; Continuité Totale
+  </text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">
+    <text x="832" y="212">• Mises à jour 1-clic vérifiées SHA-256</text>
+    <text x="832" y="232">  (signature Ed25519 + sauvegarde pré-MAJ)</text>
+    <text x="832" y="264">• QR Ed25519 ordonnances &amp; Clôture Z</text>
+    <text x="832" y="292">• Rôles RBAC stricts &amp; Journal d’Audit</text>
+    <text x="832" y="320">• Mode Confidentialité F9 en consultation</text>
+    <text x="832" y="368" font-weight="700" fill="#FBBF24">✓ Mode Lecture Seule à vie sans perte</text>
+  </g>
+</svg>

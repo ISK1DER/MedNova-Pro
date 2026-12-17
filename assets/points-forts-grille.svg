@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="1200" height="460">
+  <rect width="1200" height="460" rx="20" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2" />
+
+  <!-- En-tête -->
+  <text x="600" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#064E3B" text-anchor="middle">
+    6 Points Forts Décisifs — Tout Inclus dès la Formule Solo
+  </text>
+  <text x="600" y="70" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#475569" text-anchor="middle">
+    Aucun module caché • Aucune dépendance au débit Internet • Vos dossiers restent à 100 % sous votre contrôle
+  </text>
+
+  <!-- Ligne 1 (y=96, hauteur 160) -->
+  <!-- Carte 1 : Zéro Panne Internet -->
+  <rect x="36" y="96" width="360" height="160" rx="14" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.5" />
+  <rect x="56" y="114" width="40" height="40" rx="10" fill="#064E3B" />
+  <text x="76" y="140" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">LAN</text>
+  <text x="108" y="131" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">Zéro Panne Internet (100 % LAN)</text>
+  <text x="108" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#059669">SQLite WAL &lt; 30 ms • 50 000+ patients</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#334155">
+    <text x="56" y="182">• Synchro instantanée accueil ↔ médecins</text>
+    <text x="56" y="204">• Travail fluide même si l’ADSL / 4G coupe</text>
+    <text x="56" y="226">• Mode Lecture Seule conservé à vie</text>
+  </g>
+
+  <!-- Carte 2 : DME 360° & 8 Packs Spécialités -->
+  <rect x="420" y="96" width="360" height="160" rx="14" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.5" />
+  <rect x="440" y="114" width="40" height="40" rx="10" fill="#059669" />
+  <text x="460" y="140" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">8P</text>
+  <text x="492" y="131" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">DME 360° &amp; 8 Packs Spécialités</text>
+  <text x="492" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#047857">OMS • DDR/DPA • ECG • Dermato • ORL</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#334155">
+    <text x="440" y="182">• Bandeau allergies, grossesse &amp; 24 APCI</text>
+    <text x="440" y="204">• Constantes &amp; Bilans Bio hors-normes auto</text>
+    <text x="440" y="226">• Formulaires adaptés à votre spécialité</text>
+  </g>
+
+  <!-- Carte 3 : 100 % Tunisien CNAM & TEIF -->
+  <rect x="804" y="96" width="360" height="160" rx="14" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.5" />
+  <rect x="824" y="114" width="40" height="40" rx="10" fill="#2563EB" />
+  <text x="844" y="140" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">DT</text>
+  <text x="876" y="131" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">100 % Tunisien : CNAM &amp; TEIF 1.8.8</text>
+  <text x="876" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#2563EB">3 Filières • 24 APCI • Bordereaux 60j</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#334155">
+    <text x="824" y="182">• NGAP (C/CS/K/B) &amp; export medecins.txt</text>
+    <text x="824" y="204">• Notes d’honoraires TVA 7 %, RAS &amp; Avoirs</text>
+    <text x="824" y="226">• Bénéfice Net, Clôture Z &amp; Rétrocession</text>
+  </g>
+
+  <!-- Ligne 2 (y=276, hauteur 160) -->
+  <!-- Carte 4 : Ordonnances FR/AR & Papier Vierge -->
+  <rect x="36" y="276" width="360" height="160" rx="14" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.5" />
+  <rect x="56" y="294" width="40" height="40" rx="10" fill="#047857" />
+  <text x="76" y="320" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">Rx</text>
+  <text x="108" y="311" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">Ordonnances FR/AR &amp; Papier Vierge</text>
+  <text x="108" y="330" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#059669">450+ DPM/PCT • Dose mg/kg/j • QR</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#334155">
+    <text x="56" y="362">• Calibration papier vierge A5/A4 au mm près</text>
+    <text x="56" y="384">• 6 Certificats FR/AR &amp; aperçu PDF intégré</text>
+    <text x="56" y="406">• Alertes allergies, grossesse &amp; interactions</text>
+  </g>
+
+  <!-- Carte 5 : Chambre Noire, Écran TV & PWA -->
+  <rect x="420" y="276" width="360" height="160" rx="14" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.5" />
+  <rect x="440" y="294" width="40" height="40" rx="10" fill="#D97706" />
+  <text x="460" y="320" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">TV</text>
+  <text x="492" y="311" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">Chambre Noire, Écran TV &amp; PWA</text>
+  <text x="492" y="330" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#B45309">DICOM • /tv Vocal FR/AR • 0 DT Inclus</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#334155">
+    <text x="440" y="362">• Visionneuse DICOM, Écho, ECG &amp; Watch Folder</text>
+    <text x="440" y="384">• Tablette PWA sécurisée (constantes &amp; photos)</text>
+    <text x="440" y="406">• Rappels WhatsApp (0 DT) &amp; Recalls APCI</text>
+  </g>
+
+  <!-- Carte 6 : Migration & Cloud Anti-Crash -->
+  <rect x="804" y="276" width="360" height="160" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+  <rect x="824" y="294" width="40" height="40" rx="10" fill="#0F172A" />
+  <text x="844" y="320" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#FBBF24" text-anchor="middle">AES</text>
+  <text x="876" y="311" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">Migration Facile &amp; Cloud Anti-Crash</text>
+  <text x="876" y="330" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#334155">Scan WIA/TWAIN • CSV • AES-256-GCM</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#334155">
+    <text x="824" y="362">• Reprise archives papier dossier par dossier</text>
+    <text x="824" y="384">• Sauvegarde auto Google Drive / OneDrive</text>
+    <text x="824" y="406">• Touche F9 Confidentialité &amp; rôles RBAC</text>
+  </g>
+</svg>
