@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="./assets/hero-banner.svg" alt="MedNova Pro v2.0.0 — Suite Médicale Multi-Spécialités Tout-en-Un pour la Tunisie" width="100%" />
+<img src="./assets/hero-banner.svg" alt="MedNova Pro v2.0.3 — Suite Médicale Multi-Spécialités Tout-en-Un pour la Tunisie" width="100%" />
 
 <br /><br />
 
-[![Télécharger v2.0.0](https://img.shields.io/github/v/release/ISK1DER/MedNova-Pro?label=T%C3%A9l%C3%A9charger%20MedNova%20Pro&style=for-the-badge&color=064e3b)](https://github.com/ISK1DER/MedNova-Pro/releases/latest)
+[![Télécharger v2.0.3](https://img.shields.io/github/v/release/ISK1DER/MedNova-Pro?label=T%C3%A9l%C3%A9charger%20MedNova%20Pro&style=for-the-badge&color=064e3b)](https://github.com/ISK1DER/MedNova-Pro/releases/latest)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%20%2F%2011-64%20bits%20LAN-0f172a?style=for-the-badge&logo=windows)](https://github.com/ISK1DER/MedNova-Pro/releases/latest)
 [![100 % Tunisie](https://img.shields.io/badge/100%25%20Tunisie-DT%20%E2%80%A2%20CNAM%2024%20APCI%20%E2%80%A2%20TEIF-2563eb?style=for-the-badge)](https://github.com/ISK1DER/MedNova-Pro/releases/latest)
 [![Essai 30 jours](https://img.shields.io/badge/Essai%20Gratuit-30%20Jours%20%E2%80%A2%200%20DT-059669?style=for-the-badge)](https://github.com/ISK1DER/MedNova-Pro/releases/latest)
@@ -18,7 +18,7 @@
 </h3>
 
 <p>
-  <a href="https://github.com/ISK1DER/MedNova-Pro/releases/latest"><strong>⬇️ Télécharger v2.0.0 (Windows)</strong></a>
+  <a href="https://github.com/ISK1DER/MedNova-Pro/releases/latest"><strong>⬇️ Télécharger v2.0.3 (Windows)</strong></a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
   <a href="https://isk1der.github.io/MedNova-Pro/"><strong>📄 Kit Commercial &amp; Brochures PDF</strong></a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
@@ -30,7 +30,7 @@
 <br />
 
 <p>
-  <a href="#-pourquoi-mednova-pro-v200---les-6-points-forts-décisifs">⭐ Points Forts</a>
+  <a href="#-pourquoi-mednova-pro-v203---les-6-points-forts-décisifs">⭐ Points Forts</a>
   &nbsp;|&nbsp;
   <a href="#-comparatif-avec-les-solutions-du-marché-tunisien">📊 Comparatif Marché</a>
   &nbsp;|&nbsp;
@@ -51,10 +51,10 @@
 
 ---
 
-## ⭐ Pourquoi MedNova Pro v2.0.0 ? — Les 6 Points Forts Décisifs
+## ⭐ Pourquoi MedNova Pro v2.0.3 ? — Les 6 Points Forts Décisifs
 
 <p align="center">
-  <img src="./assets/points-forts-grille.svg" alt="Les 6 points forts décisifs de MedNova Pro v2.0.0" width="100%" />
+  <img src="./assets/points-forts-grille.svg" alt="Les 6 points forts décisifs de MedNova Pro v2.0.3" width="100%" />
 </p>
 
 > [!IMPORTANT]
@@ -68,7 +68,7 @@
   <img src="./assets/comparatif-cout-3ans.svg" alt="Comparatif Coût Total sur 3 Ans en DT et Équipements Inclus à 0 DT" width="100%" />
 </p>
 
-| Critère Décisif | **MedNova Pro v2.0.0** | **MedOryx** *(Cloud SaaS)* | **Olycab** *(Cloud SaaS)* | **StarMed Pro** *(Cloud SaaS)* | **Klindoc** *(Cloud SaaS)* | **Medwin** *(Desktop classique)* |
+| Critère Décisif | **MedNova Pro v2.0.3** | **MedOryx** *(Cloud SaaS)* | **Olycab** *(Cloud SaaS)* | **StarMed Pro** *(Cloud SaaS)* | **Klindoc** *(Cloud SaaS)* | **Medwin** *(Desktop classique)* |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Fonctionnement hors-ligne & réseau LAN (`< 30 ms`)** | ✅ **100 % autonome (SQLite WAL)** | ❌ Bloqué sans Internet | ❌ Bloqué sans Internet | ❌ 100 % navigateur | ❌ 100 % en ligne | ⚠️ Interface datée |
 | **8 Packs Spécialités (OMS, Gyn, ECG, Dermato, ORL, Opht.)** | ✅ **Inclus & combinables** | ⚠️ Partiel selon offre | ⚠️ Basique | ⚠️ Partiel | ✅ Multi-spécialités | 💰 Versions séparées |
@@ -101,7 +101,7 @@
 ### Architecture Souveraine : LAN + TV/PWA, Cloud Anti-Crash & Sécurité Ed25519
 
 <p align="center">
-  <img src="./assets/architecture-securite.svg" alt="Architecture Souveraine MedNova Pro v2.0.0" width="100%" />
+  <img src="./assets/architecture-securite.svg" alt="Architecture Souveraine MedNova Pro v2.0.3" width="100%" />
 </p>
 
 ---
@@ -147,7 +147,7 @@ Le tarif dépend uniquement de la **durée** et du **nombre de postes connectés
 
 | 1. Télécharger & Configurer | 2. Tester avec le Mode Démo (0 DT) | 3. Activer Votre Licence (`NOVA1`) |
 | :--- | :--- | :--- |
-| Téléchargez **[MedNova-Pro-Setup-2.0.0.exe](https://github.com/ISK1DER/MedNova-Pro/releases/latest)** sur Windows 10/11 (64 bits).<br /><br />Choisissez vos **Packs Spécialités**, ajoutez votre **logo, cachet & signature** et votre **papier vierge A5/A4**. | Profitez de **30 jours complets sans carte bancaire**.<br /><br />Activez le **Mode Démo 1-clic** (15 dossiers tunisiens préchargés : pédiatrie, grossesse, cardio, CNAM) sans polluer votre vraie base. | Dans **Sauvegarde & Licence**, cliquez sur **« Envoyer mon Code Machine sur WhatsApp »** (`NS-...`).<br /><br />Collez votre clé signée **Ed25519 (`NOVA1`)** : **100 % de vos données d’essai sont conservées.** |
+| Téléchargez **[MedNova-Pro-Setup-2.0.3.exe](https://github.com/ISK1DER/MedNova-Pro/releases/latest)** sur Windows 10/11 (64 bits).<br /><br />Choisissez vos **Packs Spécialités**, ajoutez votre **logo, cachet & signature** et votre **papier vierge A5/A4**. | Profitez de **30 jours complets sans carte bancaire**.<br /><br />Activez le **Mode Démo 1-clic** (15 dossiers tunisiens préchargés : pédiatrie, grossesse, cardio, CNAM) sans polluer votre vraie base. | Dans **Sauvegarde & Licence**, cliquez sur **« Envoyer mon Code Machine sur WhatsApp »** (`NS-...`).<br /><br />Collez votre clé signée **Ed25519 (`NOVA1`)** : **100 % de vos données d’essai sont conservées.** |
 
 ---
 
@@ -205,6 +205,6 @@ Aucune donnée n’est jamais effacée ni prise en otage. Votre base locale rest
 
 <br />
 
-<sub><strong>MedNova Pro v2.0.0</strong> — Conçu pour la souveraineté numérique, la rapidité clinique et la conformité des cabinets médicaux en Tunisie.</sub>
+<sub><strong>MedNova Pro v2.0.3</strong> — Conçu pour la souveraineté numérique, la rapidité clinique et la conformité des cabinets médicaux en Tunisie.</sub>
 
 </div>
